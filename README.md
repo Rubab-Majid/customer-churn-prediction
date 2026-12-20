@@ -85,6 +85,38 @@ I created a Streamlit dashboard with four sections:
 - **Predict Customer Churn:** Enter customer details to get a churn prediction.
 - **Model Insights:** Explore the trained model's important features.
 
+
+## Dashboard Screenshots
+
+### Overview
+![Overview](screenshots/overview_01.png)
+
+![Churn Distribution](screenshots/overview_02.png)
+
+### Churn Analysis
+![Churn by Contract](screenshots/churn-analysis_01.png)
+
+![Churn by Payment Method](screenshots/churn-analysis_02.png)
+
+![Customer Tenure Distribution](screenshots/churn-analysis_03.png)
+
+![Churn by Technical Support](screenshots/churn-analysis_05.png)
+
+![Business Interpretation](screenshots/churn-analysis_06.png)
+
+### Model Insights
+![Selected Model](screenshots/model-insights_01.png)
+
+![Feature Importance](screenshots/model-insights_02.png)
+
+### Customer Churn Prediction
+![Customer Information](screenshots/prediction_01.png)
+
+![Internet Services and Threshold](screenshots/prediction_03.png)
+
+![Prediction Result](screenshots/prediction_04.png)
+
+
 ## Running the Project Locally
 
 ### 1. Clone the repository
