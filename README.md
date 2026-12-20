@@ -27,6 +27,9 @@ The main purpose of this project is to:
 ## Project Structure
 
 
+## Project Structure
+
+```text
 customer_churn_prediction/
 │
 ├── dashboard/
@@ -67,6 +70,7 @@ customer_churn_prediction/
 ├── .gitignore
 ├── README.md
 └── requirements.txt
+```
 
 
 ## Project Workflow
