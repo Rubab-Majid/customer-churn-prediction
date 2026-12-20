@@ -26,12 +26,18 @@ The main purpose of this project is to:
 
 ## Project Structure
 
-```text
+
 customer_churn_prediction/
+│
+├── dashboard/
+│   └── app.py
 │
 ├── data/
 │   ├── customer-churn.csv
 │   └── customer-churn-cleaned.csv
+│
+├── models/
+│   └── churn-model.pkl
 │
 ├── notebook/
 │   ├── 01_data_understanding.ipynb
@@ -39,16 +45,29 @@ customer_churn_prediction/
 │   ├── 03_exploratory_data_analysis.ipynb
 │   └── 04_model_training.ipynb
 │
-├── models/
-│   └── churn-model.pkl
-│
-├── dashboard/
-│   └── app.py
+├── screenshots/
+│   ├── overview_01.png
+│   ├── overview_02.png
+│   ├── overview_03.png
+│   ├── churn-analysis_01.png
+│   ├── churn-analysis_02.png
+│   ├── churn-analysis_03.png
+│   ├── churn-analysis_04.png
+│   ├── churn-analysis_05.png
+│   ├── churn-analysis_06.png
+│   ├── model-insights_01.png
+│   ├── model-insights_02.png
+│   ├── model-insights_03.png
+│   ├── model-insights_04.png
+│   ├── prediction_01.png
+│   ├── prediction_02.png
+│   ├── prediction_03.png
+│   └── prediction_04.png
 │
 ├── .gitignore
-├── requirements.txt
-└── README.md
-```
+├── README.md
+└── requirements.txt
+
 
 ## Project Workflow
 
